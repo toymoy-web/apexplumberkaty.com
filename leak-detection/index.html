@@ -46,6 +46,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
 <style id="batch8-visual-fit">.service-hero-early-call{display:none}@media(max-width:600px){.service-hero-early-call{display:block;margin:.55rem 0 .8rem}.service-hero-early-call a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.5rem .9rem;border:2px solid #fff;border-radius:.5rem;background:#604320;color:#fff;font:inherit;font-weight:750;line-height:1.25;text-decoration:none}.service-hero-early-call a:focus-visible{outline:3px solid currentColor;outline-offset:3px}}@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 <style id="batch8-readback">@media(max-width:600px){main > .sec:has(+ #body-dispatch){padding-bottom:20px}main > #body-dispatch + .sec{padding-top:22px}}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -100,15 +105,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <div class="herocall"><div class="lbl">Talk to a Plumber</div><div class="num">(281) 626-9205</div><a class="btn" href="tel:+12816269205">Call Now</a></div>
 </div></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-l1" aria-labelledby="leadsmart-intake-l1-title">
 <h2 id="leadsmart-intake-l1-title">Hidden leaks, pipe joints and leaking shutoff valves</h2>
 <p>Call about leak detection in a kitchen or bathroom, a hidden line in a wall or ceiling, or a leak below ground. If it is a basement or outdoor pipe that needs repair, say where water appears. A high bill or meter movement with taps off can help locate a hidden leak. A leaking shutoff valve or pipe joint can also look like a larger line problem. Listening, electronic and thermal checks are possible methods, depending on the location.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need help finding a leak?</strong><p class="body-dispatch-text">Share where you first noticed water and whether it is still spreading.</p></div><a class="body-dispatch-call" href="tel:+12816269205">Call (281) 626-9205</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Leak Detection in Katy, TX</div><h2 class="h2-sm">Water Bill Suddenly Higher, No Obvious Leak?</h2>
 <p class="lede">If nothing in the house looks or sounds wrong but the meter still shows water moving when everything is off, the leak is almost always underground or inside a slab, and it needs equipment to locate rather than a visual inspection.</p>

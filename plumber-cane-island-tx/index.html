@@ -31,6 +31,20 @@ main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-bloc
 </style>
 <style id="batch8-visual-fit">main [data-body-dispatch-native]{background:#604320!important;color:#fff!important}main [data-body-dispatch-native] :is(h2,h3,p){color:#fff!important;opacity:1!important}main [data-body-dispatch-native] a[href^="tel:"]{background:#fff!important;color:#604320!important;border-color:#fff!important;opacity:1!important}</style>
 <style id="batch8-readback">@media(max-width:600px){main [data-body-dispatch-native]{flex-wrap:wrap;align-items:flex-start}main [data-body-dispatch-native]>a[href^="tel:"]{width:auto;min-height:44px;flex:none;max-width:100%;white-space:nowrap;line-height:1.25}}</style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -91,8 +105,8 @@ main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-bloc
 <div class="sign"><h3>Size</h3><p>About 1,100 acres</p></div>
 <div class="sign"><h3>Built</h3><p>Mid-2010s to present, still building</p></div>
 </div>
-<div class="midcta" data-body-dispatch-native="true"><div><h3>Plumbing Trouble in Cane Island?</h3><p>Call to talk through the problem with a plumber.</p></div><a class="btn pine" href="tel:+12816269205">☎ Call Now</a></div>
-<div class="kick-spaced">Where It Sits</div>
+<div class="midcta" data-body-dispatch-native="true" data-dispatch-tighten><div><h3>Plumbing Trouble in Cane Island?</h3><p>Call to talk through the problem with a plumber.</p></div><a class="btn pine" href="tel:+12816269205">☎ Call Now</a></div>
+<div class="kick-spaced" data-dispatch-edge="start">Where It Sits</div>
 <h2 class="h2-sm">Named for the Creek That Settled Katy</h2>
 <p class="lede">Before it was called Katy, the community here was known as Cane Island after the creek running through it, and it was first settled in 1872. This neighborhood takes its name from that history. Today the community has a central amenity area called Cane Quarter with pools, a fitness center, a restaurant, trails, parks and pickleball and baseball courts.</p>
 <p class="lede">Cane Island is described by local sources as inside City of Katy limits. Because sources differ on whether service comes from the city or from a utility district, the safest way to know is to read your own water bill and check your address on the city's GIS map.</p>
